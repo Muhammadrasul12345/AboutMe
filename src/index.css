@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+*{
+  transition: 0.3s all ;
+}
+
+
+.con{
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.nav a.active{
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+}
